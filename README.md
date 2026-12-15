@@ -25,8 +25,8 @@
 > **High Curiosity** | **Rapid Idea Thinker** | **Research-Driven Builder**
 
 - 🎓 Pursuing a **Bachelor’s degree in Computer Science & Engineering (CSE) at Korea University**
-- 🧠 Driven to apply **open-source** principles, fostering **transparency** and **collaboration**, while pushing technology toward **continuous**, **sustainable**, and **limitless** improvement
-- 🎨 Exploring **Technical Art**, **Automation**, **Computer Vision**, **Cloud Computing**, **Computer Grapohics**, and **Creative Development**
+- 🧠 Fostering **transparency**, **theory** and **interdisciplinary**
+- 🎨 Interested in **Computer Vision**, **AI**, **Computer Graphics**, **Computer Grapohics**, and **Creative Development**
 
 <br clear="right"/>
 
@@ -98,7 +98,7 @@ Bachelor of Computer Science & Engineering (CSE)
 
 ---
 
-⭐ **Star this repo if you like my profile!**
+*The greatest computer in the world lives inside your heads!*
 
 
 
